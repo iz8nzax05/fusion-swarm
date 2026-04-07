@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+ant_signals.txt
+logs/
+test_environment/
+.DS_Store
+desktop.ini
+Thumbs.db
