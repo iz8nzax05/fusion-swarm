@@ -6,3 +6,4 @@ test_environment/
 .DS_Store
 desktop.ini
 Thumbs.db
+.obsidian/
